@@ -1,0 +1,14 @@
+/* Stats.css */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px;
+  background: #fff;
+}
+.stat-box h3 {
+  color: #0baa60;
+  font-size: 36px;
+}
+.stat-box p {
+  font-size: 16px;
+}

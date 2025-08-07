@@ -1,0 +1,95 @@
+/* Portfolio.css
+.portfolio {
+  padding: 60px 30px;
+  background: #fff;
+}
+.portfolio h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.project-thumbnail {
+  background: #eaffea;
+  padding: 50px 20px;
+  border-radius: 10px;
+  text-align: center;
+} */
+/* src/style/Portfolio.css */
+
+.portfolio-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px 10%;
+  background: #fff;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.portfolio-left {
+  flex: 1;
+  max-width: 40%;
+}
+
+.section-tag {
+  color: #00c56f;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.portfolio-left h2 {
+  font-size: 2.2rem;
+  color: #000;
+  line-height: 1.4;
+}
+
+.highlight {
+  color: #00c56f;
+}
+
+.description {
+  margin: 20px 0;
+  color: #555;
+  font-size: 1rem;
+}
+
+.portfolio-btn {
+  background-color: #00c56f;
+  color: white;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.portfolio-btn:hover {
+  background-color: #009e57;
+}
+
+.portfolio-right {
+  flex: 1;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 60%;
+}
+
+.project-card {
+  width: 200px;
+  height: 250px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  border: 2px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #666;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}

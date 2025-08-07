@@ -1,0 +1,57 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background-color: #0baa60; /* green background */
+  color: white;
+  border-bottom: 2px solid #08934e;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo section */
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 40px;
+}
+
+
+/* Navigation links */
+.nav-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+  color: white;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #d4ffd8; /* lighter green on hover */
+}
+
+/* Download button */
+.download-cv {
+  background-color: white;
+  color: #0baa60;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.download-cv:hover {
+  background-color: #e6fff0;
+  color: #08934e;
+}

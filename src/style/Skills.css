@@ -1,0 +1,109 @@
+.skills-section {
+  padding: 4rem 2rem;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  width: 100%;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.skills-left {
+  flex: 1;
+  min-width: 280px;
+}
+
+.section-tag {
+  color: #1dbf73;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 2px solid #1dbf73;
+  padding: 0.2rem 0.8rem;
+  display: inline-block;
+  border-radius: 9999px;
+  margin-bottom: 1rem;
+}
+
+.skills-heading {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #000;
+}
+
+.skills-heading span {
+  color: #1dbf73;
+}
+
+.skills-description {
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.hire-btn {
+  padding: 0.75rem 1.5rem;
+  background-color: #1dbf73;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.hire-btn:hover {
+  background-color: #169b5e;
+}
+
+.skills-right {
+  flex: 1.2;
+  min-width: 300px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: flex-start;
+  align-items: stretch;
+}
+
+.skill-card {
+  background-color: #f9f9f9;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  flex: 1 1 260px;
+  max-width: 260px;
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+}
+
+.skill-card h4 {
+  font-size: 1.1rem;
+  margin: 0.75rem 0 0.5rem;
+  color: #000;
+}
+
+.skill-card p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.skill-icon {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 0.8rem;
+}
